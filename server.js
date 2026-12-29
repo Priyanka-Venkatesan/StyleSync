@@ -1,6 +1,7 @@
 import http from 'node:http';
 import { readFile } from 'node:fs/promises';
-import { analyse, style, chat } from './lib/stylist.js';
+import { analyse, style } from './lib/stylist.js';
+import { chat } from './lib/chat.js';
 import { hasKey, MODEL, AppError } from './lib/sarvam.js';
 
 const PORT = Number(process.env.PORT) || 3000;
@@ -8,6 +9,7 @@ const LIMIT = 6 * 1024 * 1024;
 const FILES = {
   '/': ['index.html', 'text/html'],
   '/app.js': ['app.js', 'text/javascript'],
+  '/chat.js': ['chat.js', 'text/javascript'],
   '/styles.css': ['styles.css', 'text/css']
 };
 const ROUTES = { '/api/analyze': analyse, '/api/style': style, '/api/chat': chat };

@@ -30,12 +30,13 @@ Never put the key in a file in this folder or share it.
 
 - `server.js`: local web server and API routes
 - `lib/sarvam.js`: Sarvam client
-- `lib/stylist.js`: prompts and checks on AI answers
+- `lib/stylist.js`: outfit prompts and checks on AI answers
+- `lib/chat.js`: chatbot prompt and reply handling
 - `public/`: screens, styles, browser storage
 
 ## What works
 
-Photo analysis, three looks with reasons, occasion, style and budget, wardrobe with owned items first, styling chat, saved looks, recent sessions.
+Photo analysis, three looks with reasons, occasion, style and budget, wardrobe with owned items first, chatbot on every screen with store search links (closing it clears the chat), saved looks, recent sessions.
 
 ## Limits of this version
 
